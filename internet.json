@@ -1,0 +1,13 @@
+{
+  "query": [
+    {
+      "number": 1,
+      "name": "HẢI PHÒNG CITY",
+      "ip": "123.45.67.89",
+      "port": 7777,
+      "online": 0,
+      "maxplayers": 100,
+      "password": false
+    }
+  ]
+}
