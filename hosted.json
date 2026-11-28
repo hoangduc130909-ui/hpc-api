@@ -2,7 +2,7 @@
   "query": [
     {
       "number": 1,
-      "name": "HẢI PHÒNG CITY",
+      "name": "HAI PHONG CITY",
       "ip": "123.45.67.89",
       "port": 7777,
       "online": 0,
