@@ -1,7 +1,7 @@
 {
   "clientVersion": 0,
   "client_url": "",
-  "data_full_url": "",
-  "data_lite_url": "",
-  "data_samp_url": ""
+  "data_full_url": "https://hoangduc130909-ui.github.io/hpc-api/mobile/data.json",
+  "data_lite_url": "https://hoangduc130909-ui.github.io/hpc-api/mobile/data.json",
+  "data_samp_url": "https://hoangduc130909-ui.github.io/hpc-api/mobile/data.json"
 }
