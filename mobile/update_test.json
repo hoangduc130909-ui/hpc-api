@@ -1,7 +1,7 @@
 {
   "clientVersion": 39,
   "client_url": "",
-  "data_full_url": "https://hoangduc130909-ui.github.io/hpc-api/mobile/data_full.json",
-  "data_lite_url": "https://hoangduc130909-ui.github.io/hpc-api/mobile/data_lite.json",
-  "data_samp_url": "https://hoangduc130909-ui.github.io/hpc-api/mobile/data.json"
+  "data_full_url": "https://content.unisamp-mobile.com/jmobile_cache/mobile/cache/full_list.json",
+  "data_lite_url": "https://content.unisamp-mobile.com/jmobile_cache/mobile/cache/lite_list.json",
+  "data_samp_url": "https://content.unisamp-mobile.com/jmobile_cache/mobile/cache/samp_list.json"
 }
